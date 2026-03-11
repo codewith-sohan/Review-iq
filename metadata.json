@@ -1,0 +1,5 @@
+{
+  "name": "ReviewIQ - AI Shopping Assistant",
+  "description": "An AI-powered shopping assistant that analyzes product reviews, provides summaries, extracts pros/cons, calculates a trust score, allows comparison of up to 3 products, and provides personalized recommendations.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
